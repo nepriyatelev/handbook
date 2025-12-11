@@ -1,0 +1,30 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Node / JS
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+.history/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Misc
+.env
+.env.*
+.ipynb_checkpoints/
